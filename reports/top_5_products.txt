@@ -1,0 +1,19 @@
+Top 5 Most Sold Products Report
+=============================
+
+Based on the sales data provided, here are the top 5 most sold products:
+
+1. Beans - 4 units sold
+2. Soap - 1 unit sold
+3. Toothpaste - 1 unit sold
+4. Rice - 1 unit sold
+5. Shampoo - 1 unit sold
+
+Note: The revenue calculations appear to be incorrect in the aggregation result (showing 0 for all products). The correct revenue should be:
+- Beans: 4 × $6.99 = $27.96
+- Soap: 1 × $5.49 = $5.49
+- Toothpaste: 1 × $3.99 = $3.99
+- Rice: 1 × $22.90 = $22.90
+- Shampoo: 1 × $10.99 = $10.99
+
+This report is based on the data from data.csv file.

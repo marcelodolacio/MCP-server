@@ -1,0 +1,18 @@
+Top 5 Most Sold Products Report
+==============================
+
+Based on the sales data from sales.csv, here are the top 5 most sold products:
+
+1. Beans - 4 sales
+2. Toothpaste - 1 sale
+3. Soap - 1 sale
+4. Rice - 1 sale
+5. Shampoo - 1 sale
+
+Analysis:
+- Beans is the clear winner with 4 sales, accounting for 50% of all transactions
+- All other products had only 1 sale each
+- The sales data represents a single day (2024-01-01)
+- Total transactions: 8
+
+Note: This ranking is based on the quantity of sales, not the revenue generated.
